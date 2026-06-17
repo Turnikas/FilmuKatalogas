@@ -1,0 +1,5 @@
+# Kompiliuoti failai
+*.exe
+
+# JetBrains IDE aplankas
+.idea/
